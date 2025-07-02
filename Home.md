@@ -4,14 +4,14 @@
 
 ## Planning Docs:
 
-Features List
-DB Schema
-Backend API Routes
-User Stories
-Frontend Routes
-Wireframes
-Redux State Shape
-Kanban / Scrum Board
+Features List<br>
+DB Schema<br>
+Backend API Routes<br>
+User Stories<br>
+Frontend Routes<br>
+Wireframes<br>
+Redux State Shape<br>
+Kanban / Scrum Board<br>
 
 ## Expenses
 Users should be able to view all of their pending and settled expenses.
