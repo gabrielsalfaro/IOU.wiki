@@ -13,6 +13,7 @@ Wireframes<br>
 Redux State Shape<br>
 Kanban / Scrum Board<br>
 
+# Features List
 ## Expenses
 Users should be able to view all of their pending and settled expenses.<br>
 Users should be able to create a new expense and split it with other users.<br>
@@ -37,4 +38,10 @@ Users should be able to update reoccurring expenses for groups.<br>
 Users should be able to delete reoccurring expenses for groups.<br>
 Users should be able to add and remove friends from groups.<br>
 
-
+# DB Schema
+# Backend API Routes
+# User Stories
+# Frontend Routes
+# Wireframes
+# Redux State Shape
+# Kanban / Scrum Board
