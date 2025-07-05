@@ -42,6 +42,15 @@ Users should be able to add and remove friends from groups.<br>
 
 ![Screen Shot 2025-07-04 at 11 36 58 PM](https://github.com/user-attachments/assets/d9b40ac5-9f01-424f-ba7a-6b7a353831b7)
 
+Expenses Status Codes:
+- pending
+- partially_paid
+- complete
+
+Payment Status Codes:
+- pending
+- complete
+
 # Backend API Routes
 
 ## EXPENSES
