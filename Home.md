@@ -8,7 +8,7 @@
 [DB Schema](#db-schema)<br>
 [Backend API Routes](#backend-api-routes)<br>
 [User Stories](https://github.com/gabrielsalfaro/pgp/wiki/User-Stories)<br>
-[Frontend Routes](#frontend-routes)<br>
+[Frontend Routes](https://github.com/gabrielsalfaro/pgp/wiki/Frontend-Routes)<br>
 [Wireframes](#wireframes)<br>
 [Redux State Shape](#redux-state-shape)<br>
 [Kanban / Scrum Board](https://github.com/gabrielsalfaro/pgp/projects)<br>
@@ -617,8 +617,6 @@ Creates a new payment from the **current user (payer)** toward the **appropriate
 ## FRIENDS
 
 
-
-# Frontend Routes
 
 # Wireframes
 
