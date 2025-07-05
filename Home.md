@@ -10,7 +10,7 @@
 [User Stories](https://github.com/gabrielsalfaro/pgp/wiki/User-Stories)<br>
 [Frontend Routes](https://github.com/gabrielsalfaro/pgp/wiki/Frontend-Routes)<br>
 [Wireframes](#wireframes)<br>
-[Redux State Shape](#redux-state-shape)<br>
+[Redux State Shape](https://github.com/gabrielsalfaro/pgp/wiki/Redux-State-Shape)<br>
 [Kanban / Scrum Board](https://github.com/gabrielsalfaro/pgp/projects)<br>
 
 # Features List
@@ -620,5 +620,5 @@ Creates a new payment from the **current user (payer)** toward the **appropriate
 
 # Wireframes
 
-# Redux State Shape
+
 
