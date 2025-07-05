@@ -342,8 +342,6 @@ Creates a new payment from the **current user (payer)** toward the **appropriate
 
 #### Error Responses
 
-| Scenario                         | Status | Body Example |
-|----------------------------------|--------|--------------|
 | **Invalid payment details** — amount ≤ 0 | 400 | ```json {"message":"Invalid payment details","errors":{"amount":"Amount must be greater than 0"}}``` |
 | **User not part of expense**     | 403 | ```json {"message":"You are not part of this expense"}``` |
 | **Expense not found**            | 404 | ```json {"message":"Expense not found"}``` |
