@@ -11,7 +11,7 @@
 [Frontend Routes](#frontend-routes)<br>
 [Wireframes](#wireframes)<br>
 [Redux State Shape](#redux-state-shape)<br>
-[Kanban / Scrum Board](#kanban--scrum-board)<br>
+[Kanban / Scrum Board](https://github.com/gabrielsalfaro/pgp/projects)<br>
 
 # Features List
 ## Expenses
@@ -617,7 +617,6 @@ Creates a new payment from the **current user (payer)** toward the **appropriate
 ## FRIENDS
 
 
-# User Stories
 
 # Frontend Routes
 
@@ -625,4 +624,3 @@ Creates a new payment from the **current user (payer)** toward the **appropriate
 
 # Redux State Shape
 
-# Kanban / Scrum Board
