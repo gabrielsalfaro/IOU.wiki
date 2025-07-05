@@ -40,6 +40,8 @@ Users should be able to add and remove friends from groups.<br>
 
 # DB Schema
 
+![Database Schema](https://imgur.com/a/Vrh3Uad)
+
 # Backend API Routes
 
 ## EXPENSES
