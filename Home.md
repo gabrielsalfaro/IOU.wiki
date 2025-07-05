@@ -7,7 +7,7 @@
 [Features List](#features-list)<br>
 [DB Schema](#db-schema)<br>
 [Backend API Routes](#backend-api-routes)<br>
-[User Stories](#user-stories)<br>
+[User Stories](https://github.com/gabrielsalfaro/pgp/wiki/User-Stories)<br>
 [Frontend Routes](#frontend-routes)<br>
 [Wireframes](#wireframes)<br>
 [Redux State Shape](#redux-state-shape)<br>
