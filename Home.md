@@ -80,7 +80,6 @@ Returns all pending and settled expenses for the current user.
         {
           "id": 1,
           "description": "Dinner",
-          "amount": 100.00,
           "expense_owner": 2,
           "status": "pending",
           "created_at": "2024-07-03T12:00:00",
@@ -91,7 +90,6 @@ Returns all pending and settled expenses for the current user.
               "expense_id": 1,
               "user_id": 2,
               "amount_owed": 50.00,
-              "amount_paid": 0.00,
               "settled": false,
               "created_at": "2024-07-03T12:00:00",
               "updated_at": "2024-07-03T12:00:00"
@@ -101,7 +99,6 @@ Returns all pending and settled expenses for the current user.
               "expense_id": 1,
               "user_id": 3,
               "amount_owed": 50.00,
-              "amount_paid": 0.00,
               "settled": false,
               "created_at": "2024-07-03T12:00:00",
               "updated_at": "2024-07-03T12:00:00"
@@ -140,18 +137,16 @@ Creates a new expense and splits it with other users.
     "expense": {
       "id": 2,
       "description": "Lunch",
-      "amount": 60.00,
       "expense_owner": 1,
       "status": "pending",
       "created_at": "2024-07-03T12:00:00",
       "updated_at": "2024-07-03T12:00:00",
-      "expense_members": [ //show associated members part of expense (from expense_members table)
+      "expense_members": [
         {
           "id": 1,
           "expense_id": 2,
           "user_id": 2,
           "amount_owed": 30.00,
-          "amount_paid": 0.00,
           "settled": false,
           "created_at": "2024-07-03T12:00:00",
           "updated_at": "2024-07-03T12:00:00"
@@ -161,7 +156,6 @@ Creates a new expense and splits it with other users.
           "expense_id": 2,
           "user_id": 3,
           "amount_owed": 30.00,
-          "amount_paid": 0.00,
           "settled": false,
           "created_at": "2024-07-03T12:00:00",
           "updated_at": "2024-07-03T12:00:00"
@@ -207,7 +201,6 @@ Updates an expense for the current user.
     "expense": {
       "id": 1,
       "description": "Dinner - Updated",
-      "amount": 150.00,
       "expense_owner": 1,
       "status": "pending",
       "created_at": "2024-07-03T12:00:00",
@@ -218,7 +211,6 @@ Updates an expense for the current user.
           "expense_id": 1,
           "user_id": 2,
           "amount_owed": 50.00,
-          "amount_paid": 0.00,
           "settled": false,
           "created_at": "2024-07-03T12:00:00",
           "updated_at": "2024-07-03T12:00:00"
@@ -228,7 +220,6 @@ Updates an expense for the current user.
           "expense_id": 1,
           "user_id": 3,
           "amount_owed": 50.00,
-          "amount_paid": 0.00,
           "settled": false,
           "created_at": "2024-07-03T12:00:00",
           "updated_at": "2024-07-03T12:00:00"
@@ -238,7 +229,6 @@ Updates an expense for the current user.
           "expense_id": 1,
           "user_id": 4,
           "amount_owed": 50.00,
-          "amount_paid": 0.00,
           "settled": false,
           "created_at": "2024-07-03T12:00:00",
           "updated_at": "2024-07-03T12:00:00"
