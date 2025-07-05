@@ -40,7 +40,7 @@ Users should be able to add and remove friends from groups.<br>
 
 # DB Schema
 
-![Screen Shot 2025-07-04 at 11 36 58 PM](https://github.com/user-attachments/assets/d9b40ac5-9f01-424f-ba7a-6b7a353831b7)
+![Screen Shot 2025-07-04 at 11 48 05 PM](https://github.com/user-attachments/assets/e291b77a-b153-480a-ad72-28cd1ca0a017)
 
 Expenses Status Codes:
 - pending
@@ -50,6 +50,11 @@ Expenses Status Codes:
 Payment Status Codes:
 - pending
 - complete
+
+Friend Request Status:
+- pending
+- declined
+- accepted
 
 # Backend API Routes
 
