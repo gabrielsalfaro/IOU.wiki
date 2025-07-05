@@ -299,6 +299,55 @@ Delete an existing comment.
     ```
 
 ## PAYMENTS
+### Create a Payment
+
+Creates a new payment from the **current user (payer)** toward the **appropriate payee(s) derived from the expense**.
+
+* **Require Authentication:** true  
+* **Request**
+  * **Method:** `POST`  
+  * **Route path:** `/api/payments`  
+  * **Headers:**  
+    * `Content-Type: application/json`
+  * **Body:**
+    ```json
+    {
+      "expense_id": 4,
+      "amount": 25.00,
+      "note": "Thanks for dinner"
+    }
+    ```
+
+* **Successful Response**
+  * **Status Code:** 201  
+  * **Headers:**  
+    * `Content-Type: application/json`
+  * **Body:**
+    ```json
+    {
+      "payment": {
+        "id": 2,
+        "expense_id": 4,
+        "payer_id": 1,       // current user
+        "amount": 25.00,
+        "status": "completed",
+        "note": "Thanks for dinner",
+        "created_at": "2024-07-03T12:00:00",
+        "updated_at": "2024-07-03T12:00:00"
+      }
+    }
+    ```
+
+---
+
+#### Error Responses
+
+| Scenario                         | Status | Body Example |
+|----------------------------------|--------|--------------|
+| **Invalid payment details** — amount ≤ 0 | 400 | ```json {"message":"Invalid payment details","errors":{"amount":"Amount must be greater than 0"}}``` |
+| **User not part of expense**     | 403 | ```json {"message":"You are not part of this expense"}``` |
+| **Expense not found**            | 404 | ```json {"message":"Expense not found"}``` |
+| **Expense already fully settled**| 400 | ```json {"message":"Expense already settled"}``` |
 
 ## FRIENDS
 
