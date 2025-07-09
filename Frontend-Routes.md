@@ -50,4 +50,24 @@ This page displays detailed information about a specific expense, including all 
 
 * `DELETE /api/expenses/:expenseId/comments/:commentId`
 
+PAYMENTS - 
+
+/api/expenses/:expenseId/payments
+Payments list (within a specific expense)
+This endpoint is used on the /expenses/:expenseId detail page to show all payments related to that expense. Each listed user will have their payment status (Paid/Unpaid) displayed. If the user is logged in and part of the expense, they can mark their portion as paid.
+
+GET /api/expenses/:expenseId/payments – Get all payment records for an expense
+
+POST /api/expenses/:expenseId/payments – Submit a new payment for the current user
+
+/api/payments/:paymentId
+Individual payment actions
+This endpoint is used when managing a single payment. If you're the creator of the expense, you can update or delete individual payments as needed.
+
+PUT /api/payments/:paymentId – Update payment status (from unpaid to paid)
+
+DELETE /api/payments/:paymentId – Remove a payment record (e.g., if it was added in error)
+
+Let me
+
 
