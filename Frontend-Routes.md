@@ -36,9 +36,12 @@ If the logged-in user is the owner of an expense, they will see Edit and Delete 
 The page also includes a navigation bar with login/signup or logout buttons.
 
 * `GET /api/expenses`
+
 * `POST /api/expenses/:id/`
 
 ## `/api/expenses/:expenseId`
+
+
 ### Expense detail page
 This page displays detailed information about a specific expense, including all comments made by users involved in that expense. Logged in users who are part of the expense can post new comments, and edit or delete their own comments. A navigation bar with login/signup or logout buttons is also displayed.
 
@@ -50,23 +53,45 @@ This page displays detailed information about a specific expense, including all 
 
 * `DELETE /api/expenses/:expenseId/comments/:commentId`
 
-PAYMENTS - 
 
-/api/expenses/:expenseId/payments
-Payments list (within a specific expense)
+## `/api/expenses/:expenseId/payments`
+### Payments list (within a specific expense)
 This endpoint is used on the /expenses/:expenseId detail page to show all payments related to that expense. Each listed user will have their payment status (Paid/Unpaid) displayed. If the user is logged in and part of the expense, they can mark their portion as paid.
 
-GET /api/expenses/:expenseId/payments – Get all payment records for an expense
+* `GET /api/expenses/:expenseId/payments` – Get all payment records for an expense
 
-POST /api/expenses/:expenseId/payments – Submit a new payment for the current user
+* `POST /api/expenses/:expenseId/payments` – Submit a new payment for the current user
 
-/api/payments/:paymentId
-Individual payment actions
+
+## `/api/payments/:paymentId`
+### Individual payment actions
 This endpoint is used when managing a single payment. If you're the creator of the expense, you can update or delete individual payments as needed.
 
-PUT /api/payments/:paymentId – Update payment status (from unpaid to paid)
+* `PUT /api/payments/:paymentId` – Update payment status (from unpaid to paid)
 
-DELETE /api/payments/:paymentId – Remove a payment record (e.g., if it was added in error)
+* `DELETE /api/payments/:paymentId` – Remove a payment record (e.g., if it was added in error)
+
+
+## `/friends`
+### Friends list page
+This page displays a list of all friends of the currently logged-in user. It also displays incoming pending friend requests and allows the user to accept or decline them.
+
+* `GET /api/friends` – Fetch the logged-in user's friends and pending requests
+
+* `POST /api/friends/add` – Send a friend request to another user
+
+* `DELETE /api/friends/remove/:friendId` – Remove a friend or cancel a pending request
+
+* `PUT /api/friends/accept/:friendId `– Accept a pending friend request
+
+* `DELETE /api/friends/decline/:friendId` – Decline a pending friend request
+
+
+## `/users/:id`
+### User profile page
+This page displays information about a specific user. If the visiting user is logged in and not already friends with the viewed user, they can send a friend request.
+
+* `POST /api/friends/add` – Send a friend request to the user with id
 
 
 
