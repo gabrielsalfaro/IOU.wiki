@@ -68,6 +68,6 @@ PUT /api/payments/:paymentId – Update payment status (from unpaid to paid)
 
 DELETE /api/payments/:paymentId – Remove a payment record (e.g., if it was added in error)
 
-Let me
+
 
 
