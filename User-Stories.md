@@ -24,6 +24,7 @@
 - I can click a "Delete" button next to the expense, and if it’s not yet settled, remove it entirely.
 - So that I can get rid of outdated or incorrect expenses.
 
+
 ## Comments
 
 ### Viewing Comments
@@ -52,7 +53,8 @@
     * I can click a "Delete" button to permanently remove my comment.
       * So that I can clean up old or unnecessary messages.
 
-### PAYMENTS 
+
+## PAYMENTS 
 
 ### Viewing Payment History
 As a logged-in user,
@@ -113,4 +115,37 @@ When I'm on the /expenses/:id page:
 
 I can delete a payment entry, but only if it hasn't been finalized (e.g., processed or confirmed)
 So that I can correct errors in the payment history.
+
+
 ## Friends
+
+### View Friends
+* As a logged-in user, I want to be able to view all my current friends.
+  * When I’m on the `/friends` page:
+    * I can see a list of all users I’ve added as friends and who have accepted the request.
+    * Each friend in the list should display relevant user info (e.g., username, profile image).
+      * So that I can easily keep track of the people I’m connected with on the platform.
+
+### Add a Friend
+* As a logged-in user, I want to be able to send a friend request to another user.
+  * When I’m on a user’s profile page (e.g., `/users/:id`):
+    * I can click an “Add Friend” button to send a request.
+    * The backend should create a new row in the friends table with a pending status.
+    * The UI should reflect the pending state (e.g., "Friend Request Sent").
+      * So that I can connect with others on the platform and interact with them.
+
+### Accept a Friend Request
+* As a logged-in user, I want to be able to accept a friend request sent to me.
+  * When I’m on the `/friends` page:
+    * I can view incoming friend requests.
+    * I can accept a request by clicking “Accept.”
+    * This updates the friends table row status to accepted.
+      * So that I can approve new friendships and build my friend list.
+
+### Remove a Friend
+* As a logged-in user, I want to be able to remove a friend.
+  * When I’m on the `/friends` page viewing my friends list:
+    * I can click a “Remove Friend” button next to a user.
+    * This deletes the associated row in the friends table.
+    * The UI updates to remove the friend from my list.
+      * So that I can control who I stay connected with.
