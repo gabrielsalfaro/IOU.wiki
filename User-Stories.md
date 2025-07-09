@@ -52,28 +52,65 @@
     * I can click a "Delete" button to permanently remove my comment.
       * So that I can clean up old or unnecessary messages.
 
-## Payments
-Viewing Payments
-As a logged-in user who is part of an expense, I want to be able to view the status of all payments related to that expense.
+### PAYMENTS 
+
+### Viewing Payment History
+As a logged-in user,
+I want to view a detailed history of all payments I’ve made or received across all expenses,
+When I'm on the /payments/history page:
+
+I can see a chronological list of payments, including the amount, date, associated expense, and the users involved.
+So that I can track my financial activity and stay informed about what has been paid.
+
+### Viewing Payments (Per Expense)
+As a logged-in user who is part of an expense,
+I want to be able to view the status of all payments related to that expense,
 When I'm on the /expenses/:id page:
+
 I can see a list showing who has paid, who still owes, and the amount for each person.
 So that I can clearly understand what has been settled and what is still pending.
 
-Making Payments
-As a logged-in user who owes part of an expense, I want to be able to mark my portion as paid.
+### Making a Payment (via Modal)
+As a logged-in user who owes part of an expense,
+I want to be able to pay my share directly from the expense page via a secure modal,
+When I click the “Pay Now” button on the /expenses/:id page:
+
+A payment modal opens showing:
+
+My owed amount
+
+The total expense
+
+A credit card form to enter my card details (standard format)
+
+After I click "Pay",
+
+I see a confirmation popup: “Payment info saved”
+So that I can settle what I owe quickly and securely.
+
+Marking as Paid (Manual Option)
+As a logged-in user who owes part of an expense,
+I want to manually mark my portion as paid if I paid offline (e.g., cash or another app),
 When I'm on the /expenses/:id page:
+
 I can click a “Mark as Paid” button next to my name if I haven’t paid yet.
-So that I can indicate that I’ve settled my share.
+So that I can reflect that my share has been settled.
 
-Updating Payments
-As a logged-in user who created the expense, I want to be able to update a payment’s status manually if needed.
+### Updating Payment Status
+As a logged-in user who created the expense,
+I want to be able to update a user’s payment status (paid/unpaid) manually,
 When I'm on the /expenses/:id page:
-I can mark someone’s portion as paid or unpaid (if needed), but only for the users involved in the expense.
-So that I can help manage payment records accurately in case someone forgets to mark their status.
 
-Deleting Payments
-As a logged-in user who created the expense, I want to be able to remove a payment record if it was added by mistake.
+I can mark someone’s portion as paid or unpaid
+
+Only for users involved in that expense
+So that I can manage payment records accurately.
+
+### Deleting a Payment Record
+As a logged-in user who created the expense,
+I want to be able to delete an incorrect or duplicate payment record,
 When I'm on the /expenses/:id page:
-I can delete a payment record from the list (if it hasn’t been finalized).
-So that I can clean up any incorrect or duplicate payment entries.
+
+I can delete a payment entry, but only if it hasn't been finalized (e.g., processed or confirmed)
+So that I can correct errors in the payment history.
 ## Friends
