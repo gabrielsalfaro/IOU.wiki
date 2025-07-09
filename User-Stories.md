@@ -54,7 +54,7 @@
       * So that I can clean up old or unnecessary messages.
 
 
-## PAYMENTS 
+## Payments 
 
 ### Viewing Payment History
 * As a logged-in user, I want to view a detailed history of all payments I’ve made or received across all expenses.
