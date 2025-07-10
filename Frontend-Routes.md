@@ -64,7 +64,7 @@ This endpoint is used on the /expenses/:expenseId detail page to show all paymen
 
 
 ### GET /api/payments
-* Get all payment records in the system (for admin/debugging – not exposed in UI)
+* Get all payment records in the system (for admin) 
 
 ### GET /api/payments/current
 * Get all payments made by the currently logged-in user.
@@ -74,7 +74,7 @@ This endpoint is used on the /expenses/:expenseId detail page to show all paymen
 * Displays past and pending payments made by the user across all expenses
 
 ### PUT /api/payments/:paymentId
-* Update a payment record (e.g., mark it as paid)
+* Update a payment record ( mark it as paid)
 
 * Only allowed by the payer or expense owner
 
