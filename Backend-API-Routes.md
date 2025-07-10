@@ -511,120 +511,165 @@ Deletes a comment owned by the current user.
 
 ## PAYMENTS
 ### Create a Payment
-
-Creates a new payment from the **current user (payer)** toward the **appropriate payee(s) derived from the expense**.
-
-* **Require Authentication:** true  
-* **Request**
-  * **Method:** `POST`  
-  * **Route path:** `/api/payments`  
-  * **Headers:**  
-    * `Content-Type: application/json`
-  * **Body:**
-    ```json
-    {
-      "expense_id": 4,
-      "amount": 25.00,
-      "note": "Thanks for dinner"
-    }
-    ```
-
-* **Successful Response**
-  * **Status Code:** 201  
-  * **Headers:**  
-    * `Content-Type: application/json`
-  * **Body:**
-    ```json
-    {
-      "payment": {
-        "id": 2,
-        "expense_id": 4,
-        "payer_id": 1,       // current user
-        "amount": 25.00,
-        "status": "completed",
-        "note": "Thanks for dinner",
-        "created_at": "2024-07-03T12:00:00",
-        "updated_at": "2024-07-03T12:00:00"
-      }
-    }
-    ```
-### GET /api/payments/current – Get Current User’s Payments
-Returns all payments where the current user is the payer. Used for the Payment History Page.
-
-* **Require Authentication: true
-
-* **Request
-  Method: GET
-  Route Path: /api/payments/current
-
-* **Successful Response
-* **Status Code: 200 OK
-
-
-{
- * "payments": [
-    {
-      * "id": 2,
-      * "expense_id": 4,
-      * "payer_id": 1,
-      * "amount": 25.00,
-      * "status": "completed",
-      * "note": "Thanks for dinner",
-      * "created_at": "2024-07-03T12:00:00"
-    },
-    ...
-  ]
-}
-
-
-### GET /api/payments/expense/:expenseId – Get Payments for One Expense
-Returns all payment records tied to a specific expense. Used to show who has paid on the Expense Details Page.
-
-* Require Authentication: true
-
-* Request
-* Method: GET
-* Route Path: /api/payments/expense/:expenseId
-
-* Successful Response
-* Status Code: 200 OK
-
-
-{
-  * "payments": [
-    {
-      * "id": 2,
-      * "expense_id": 4,
-      * "payer_id": 1,
-      * "amount": 25.00,
-      * "status": "completed",
-      * "note": "Thanks for dinner",
-      * "created_at": "2024-07-03T12:00:00"
-    },
-    ...
-  ]
-}
-
-### PUT /api/payments/:paymentId – Update Payment Status
-Marks an existing payment as paid or updates its metadata. Optional and depends on your app logic.
+Creates a new payment from the current user (payer) toward the appropriate payee(s) derived from the expense.
 
 Require Authentication: true
 
 Request
-Method: PUT
-Route Path: /api/payments/:paymentId
-Headers:
 
+Method: POST
+
+Route path: /api/payments
+
+Headers:
 
 Content-Type: application/json
 
+Body:
+
+json
+Copy
+Edit
+{
+  "expense_id": 4,
+  "amount": 25.00,
+  "note": "Thanks for dinner"
+}
+Successful Response
+
+Status Code: 201
+
+Headers:
+
+Content-Type: application/json
+
+Body:
+
+json
+Copy
+Edit
+{
+  "payment": {
+    "id": 2,
+    "expense_id": 4,
+    "payer_id": 1,
+    "amount": 25.00,
+    "status": "completed",
+    "note": "Thanks for dinner",
+    "created_at": "2024-07-03T12:00:00",
+    "updated_at": "2024-07-03T12:00:00"
+  }
+}
+Get All Payments for Current User
+Returns all payments where the current user is the payer. Used for the Payment History Page.
+
+Require Authentication: true
+
+Request
+
+Method: GET
+
+Route path: /api/payments/current
+
+Successful Response
+
+Status Code: 200
+
+Headers:
+
+Content-Type: application/json
+
+Body:
+
+json
+Copy
+Edit
+{
+  "payments": [
+    {
+      "id": 2,
+      "expense_id": 4,
+      "payer_id": 1,
+      "amount": 25.00,
+      "status": "completed",
+      "note": "Thanks for dinner",
+      "created_at": "2024-07-03T12:00:00"
+    }
+  ]
+}
+Get All Payments for an Expense
+Returns all payment records tied to a specific expense. Used to show who has paid on the Expense Details Page.
+
+Require Authentication: true
+
+Request
+
+Method: GET
+
+Route path: /api/payments/expense/:expenseId
+
+Successful Response
+
+Status Code: 200
+
+Headers:
+
+Content-Type: application/json
+
+Body:
+
+json
+Copy
+Edit
+{
+  "payments": [
+    {
+      "id": 2,
+      "expense_id": 4,
+      "payer_id": 1,
+      "amount": 25.00,
+      "status": "completed",
+      "note": "Thanks for dinner",
+      "created_at": "2024-07-03T12:00:00"
+    }
+  ]
+}
+Update a Payment
+Marks an existing payment as paid or updates its metadata.
+
+Require Authentication: true
+
+Request
+
+Method: PUT
+
+Route path: /api/payments/:paymentId
+
+Headers:
+
+Content-Type: application/json
+
+Body:
+
+json
+Copy
+Edit
 {
   "status": "completed"
 }
 Successful Response
-Status Code: 200 OK
 
+Status Code: 200
 
+Headers:
+
+Content-Type: application/json
+
+Body:
+
+json
+Copy
+Edit
 {
   "payment": {
     "id": 2,
@@ -632,9 +677,6 @@ Status Code: 200 OK
     "updated_at": "2024-07-03T13:00:00"
   }
 }
-
-
----
 
 
 
