@@ -67,9 +67,14 @@ This endpoint is used on the /expenses/:expenseId detail page to show all paymen
 ### Individual payment actions
 This endpoint is used when managing a single payment. If you're the creator of the expense, you can update or delete individual payments as needed.
 
-* `PUT /api/payments/:paymentId` – Update payment status (from unpaid to paid)
+* (GET /api/payments – Get all payments 
 
-* `DELETE /api/payments/:paymentId` – Remove a payment record (e.g., if it was added in error)
+* GET /api/payments/current – Get all payments for the logged-in user (used on the Payment History Page)
+
+* PUT /api/payments/:paymentId – Update a payment’s status (e.g., mark it as paid after confirmation)
+
+
+
 
 
 ## `/friends`
