@@ -63,15 +63,22 @@ This endpoint is used on the /expenses/:expenseId detail page to show all paymen
 * `POST /api/expenses/:expenseId/payments` – Submit a new payment for the current user
 
 
-## `/api/payments/:paymentId`
-### Individual payment actions
-This endpoint is used when managing a single payment. If you're the creator of the expense, you can update or delete individual payments as needed.
+### GET /api/payments
+* Get all payment records in the system (for admin/debugging – not exposed in UI)
 
-* (GET /api/payments – Get all payments 
+### GET /api/payments/current
+* Get all payments made by the currently logged-in user.
 
-* GET /api/payments/current – Get all payments for the logged-in user (used on the Payment History Page)
+* Used in the Payment History Page (/payments)
 
-* PUT /api/payments/:paymentId – Update a payment’s status (e.g., mark it as paid after confirmation)
+* Displays past and pending payments made by the user across all expenses
+
+### PUT /api/payments/:paymentId
+* Update a payment record (e.g., mark it as paid)
+
+* Only allowed by the payer or expense owner
+
+* Used for updating payment status or correcting a record
 
 
 
