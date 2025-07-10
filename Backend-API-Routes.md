@@ -527,13 +527,13 @@ Deletes a comment owned by the current user.
 
 * Body:
 
-
+ ```json
 {
   "expense_id": 4,
   "amount": 25.00,
   "note": "Thanks for dinner"
 }
-
+```
 * Successful Response
 
 * Status Code: 201
@@ -544,7 +544,7 @@ Deletes a comment owned by the current user.
 
 * Body:
 
-
+ ```json
 {
   "payment": {
     "id": 2,
@@ -557,6 +557,7 @@ Deletes a comment owned by the current user.
     "updated_at": "2024-07-03T12:00:00"
   }
 }
+```
 * **Get All Payments for Current User
 Returns all payments where the current user is the payer. Used for the Payment History Page.
 
@@ -577,7 +578,7 @@ Status Code: 200
 * Content-Type: application/json
 
 * Body:
-
+ ```json
 
 {
   "payments": [
@@ -592,6 +593,7 @@ Status Code: 200
     }
   ]
 }
+```
 * ** Get All Payments for an Expense
 Returns all payment records tied to a specific expense. Used to show who has paid on the Expense Details Page.
 
@@ -613,7 +615,7 @@ Returns all payment records tied to a specific expense. Used to show who has pai
 
 * Body:
 
-
+ ```json
 {
   "payments": [
     {
@@ -627,6 +629,7 @@ Returns all payment records tied to a specific expense. Used to show who has pai
     }
   ]
 }
+```
 * **Update a Payment
 Marks an existing payment as paid or updates its metadata.
 
@@ -643,11 +646,12 @@ Marks an existing payment as paid or updates its metadata.
 * Content-Type: application/json
 
 * Body:
-
+ ```json
 
 {
   "status": "completed"
 }
+```
 * Successful Response
 
 * Status Code: 200
@@ -657,7 +661,7 @@ Marks an existing payment as paid or updates its metadata.
 * Content-Type: application/json
 
 * Body:
-
+ ```json
 
 {
   "payment": {
@@ -666,7 +670,7 @@ Marks an existing payment as paid or updates its metadata.
     "updated_at": "2024-07-03T13:00:00"
   }
 }
-
+```
 
 
 ## FRIENDS
