@@ -548,15 +548,70 @@ Creates a new payment from the **current user (payer)** toward the **appropriate
       }
     }
     ```
+### GET /api/payments/current – Get Current User’s Payments
+Returns all payments where the current user is the payer. Used for the Payment History Page.
+
+Require Authentication: true
+
+Request
+Method: GET
+Route Path: /api/payments/current
+
+Successful Response
+Status Code: 200 OK
+
+json
+Copy
+Edit
+{
+  "payments": [
+    {
+      "id": 2,
+      "expense_id": 4,
+      "payer_id": 1,
+      "amount": 25.00,
+      "status": "completed",
+      "note": "Thanks for dinner",
+      "created_at": "2024-07-03T12:00:00"
+    },
+    ...
+  ]
+}
+
+
+### GET /api/payments/expense/:expenseId – Get Payments for One Expense
+Returns all payment records tied to a specific expense. Used to show who has paid on the Expense Details Page.
+
+Require Authentication: true
+
+Request
+Method: GET
+Route Path: /api/payments/expense/:expenseId
+
+Successful Response
+Status Code: 200 OK
+
+json
+Copy
+Edit
+{
+  "payments": [
+    {
+      "id": 2,
+      "expense_id": 4,
+      "payer_id": 1,
+      "amount": 25.00,
+      "status": "completed",
+      "note": "Thanks for dinner",
+      "created_at": "2024-07-03T12:00:00"
+    },
+    ...
+  ]
+}
+
 
 ---
 
-#### Error Responses
-
-| **Invalid payment details** — amount ≤ 0 | 400 | ```json {"message":"Invalid payment details","errors":{"amount":"Amount must be greater than 0"}}``` |
-| **User not part of expense**     | 403 | ```json {"message":"You are not part of this expense"}``` |
-| **Expense not found**            | 404 | ```json {"message":"Expense not found"}``` |
-| **Expense already fully settled**| 400 | ```json {"message":"Expense already settled"}``` |
 
 
 ## FRIENDS
@@ -588,6 +643,34 @@ Returns a list of all accepted friends for the current user.
         }
       ]
     }
+
+### PUT /api/payments/:paymentId – Update Payment Status
+Marks an existing payment as paid or updates its metadata. Optional and depends on your app logic.
+
+Require Authentication: true
+
+Request
+Method: PUT
+Route Path: /api/payments/:paymentId
+Headers:
+
+
+Content-Type: application/json
+
+{
+  "status": "completed"
+}
+Successful Response
+Status Code: 200 OK
+
+
+{
+  "payment": {
+    "id": 2,
+    "status": "completed",
+    "updated_at": "2024-07-03T13:00:00"
+  }
+}
 
     ```
 
