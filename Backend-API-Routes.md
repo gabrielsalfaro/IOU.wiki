@@ -551,28 +551,26 @@ Creates a new payment from the **current user (payer)** toward the **appropriate
 ### GET /api/payments/current – Get Current User’s Payments
 Returns all payments where the current user is the payer. Used for the Payment History Page.
 
-Require Authentication: true
+* **Require Authentication: true
 
-Request
-Method: GET
-Route Path: /api/payments/current
+* **Request
+  Method: GET
+  Route Path: /api/payments/current
 
-Successful Response
-Status Code: 200 OK
+* **Successful Response
+* **Status Code: 200 OK
 
-json
-Copy
-Edit
+
 {
-  "payments": [
+ * "payments": [
     {
-      "id": 2,
-      "expense_id": 4,
-      "payer_id": 1,
-      "amount": 25.00,
-      "status": "completed",
-      "note": "Thanks for dinner",
-      "created_at": "2024-07-03T12:00:00"
+      * "id": 2,
+      * "expense_id": 4,
+      * "payer_id": 1,
+      * "amount": 25.00,
+      * "status": "completed",
+      * "note": "Thanks for dinner",
+      * "created_at": "2024-07-03T12:00:00"
     },
     ...
   ]
@@ -582,28 +580,26 @@ Edit
 ### GET /api/payments/expense/:expenseId – Get Payments for One Expense
 Returns all payment records tied to a specific expense. Used to show who has paid on the Expense Details Page.
 
-Require Authentication: true
+* Require Authentication: true
 
-Request
-Method: GET
-Route Path: /api/payments/expense/:expenseId
+* Request
+* Method: GET
+* Route Path: /api/payments/expense/:expenseId
 
-Successful Response
-Status Code: 200 OK
+* Successful Response
+* Status Code: 200 OK
 
-json
-Copy
-Edit
+
 {
-  "payments": [
+  * "payments": [
     {
-      "id": 2,
-      "expense_id": 4,
-      "payer_id": 1,
-      "amount": 25.00,
-      "status": "completed",
-      "note": "Thanks for dinner",
-      "created_at": "2024-07-03T12:00:00"
+      * "id": 2,
+      * "expense_id": 4,
+      * "payer_id": 1,
+      * "amount": 25.00,
+      * "status": "completed",
+      * "note": "Thanks for dinner",
+      * "created_at": "2024-07-03T12:00:00"
     },
     ...
   ]
