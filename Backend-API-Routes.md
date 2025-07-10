@@ -605,6 +605,34 @@ Returns all payment records tied to a specific expense. Used to show who has pai
   ]
 }
 
+### PUT /api/payments/:paymentId – Update Payment Status
+Marks an existing payment as paid or updates its metadata. Optional and depends on your app logic.
+
+Require Authentication: true
+
+Request
+Method: PUT
+Route Path: /api/payments/:paymentId
+Headers:
+
+
+Content-Type: application/json
+
+{
+  "status": "completed"
+}
+Successful Response
+Status Code: 200 OK
+
+
+{
+  "payment": {
+    "id": 2,
+    "status": "completed",
+    "updated_at": "2024-07-03T13:00:00"
+  }
+}
+
 
 ---
 
@@ -640,33 +668,6 @@ Returns a list of all accepted friends for the current user.
       ]
     }
 
-### PUT /api/payments/:paymentId – Update Payment Status
-Marks an existing payment as paid or updates its metadata. Optional and depends on your app logic.
-
-Require Authentication: true
-
-Request
-Method: PUT
-Route Path: /api/payments/:paymentId
-Headers:
-
-
-Content-Type: application/json
-
-{
-  "status": "completed"
-}
-Successful Response
-Status Code: 200 OK
-
-
-{
-  "payment": {
-    "id": 2,
-    "status": "completed",
-    "updated_at": "2024-07-03T13:00:00"
-  }
-}
 
     ```
 
