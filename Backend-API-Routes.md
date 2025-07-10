@@ -511,7 +511,8 @@ Deletes a comment owned by the current user.
 
 ## PAYMENTS
 ### Create a Payment
- ###Creates a new payment from the current user (payer) toward the appropriate payee(s) derived from the expense.
+ 
+### Creates a new payment from the current user (payer) toward the appropriate payee(s) derived from the expense.
 
 * Require Authentication: true
 
@@ -558,7 +559,7 @@ Deletes a comment owned by the current user.
   }
 }
 ```
-###Get All Payments for Current User
+### Get All Payments for Current User
 Returns all payments where the current user is the payer. Used for the Payment History Page.
 
 * Require Authentication: true
@@ -594,7 +595,7 @@ Status Code: 200
   ]
 }
 ```
-###Get All Payments for an Expense
+### Get All Payments for an Expense
 Returns all payment records tied to a specific expense. Used to show who has paid on the Expense Details Page.
 
 * Require Authentication: true
@@ -630,7 +631,7 @@ Returns all payment records tied to a specific expense. Used to show who has pai
   ]
 }
 ```
-###Update a Payment
+### Update a Payment
 Marks an existing payment as paid or updates its data
 
 * Require Authentication: true
