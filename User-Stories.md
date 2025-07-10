@@ -112,22 +112,19 @@
 * As a logged-in user, I want to be able to send a friend request to another user.
   * When I’m on a user’s profile page (e.g., `/users/:id`):
     * I can click an “Add Friend” button to send a request.
-    * The backend should create a new row in the friends table with a pending status.
     * The UI should reflect the pending state (e.g., "Friend Request Sent").
       * So that I can connect with others on the platform and interact with them.
 
 ### Accept a Friend Request
 * As a logged-in user, I want to be able to accept a friend request sent to me.
-  * When I’m on the `/friends` page:
+  * When I’m on the `/friends/pending` page:
     * I can view incoming friend requests.
     * I can accept a request by clicking “Accept.”
-    * This updates the friends table row status to accepted.
       * So that I can approve new friendships and build my friend list.
 
 ### Remove a Friend
 * As a logged-in user, I want to be able to remove a friend.
   * When I’m on the `/friends` page viewing my friends list:
     * I can click a “Remove Friend” button next to a user.
-    * This deletes the associated row in the friends table.
     * The UI updates to remove the friend from my list.
       * So that I can control who I stay connected with.
