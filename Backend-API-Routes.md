@@ -511,43 +511,40 @@ Deletes a comment owned by the current user.
 
 ## PAYMENTS
 ### Create a Payment
-Creates a new payment from the current user (payer) toward the appropriate payee(s) derived from the expense.
+* ***Creates a new payment from the current user (payer) toward the appropriate payee(s) derived from the expense.
 
-Require Authentication: true
+* Require Authentication: true
 
-Request
+* Request
 
-Method: POST
+* Method: POST
 
-Route path: /api/payments
+* Route path: /api/payments
 
-Headers:
+* Headers:
 
-Content-Type: application/json
+* Content-Type: application/json
 
-Body:
+* Body:
 
-json
-Copy
-Edit
+
 {
   "expense_id": 4,
   "amount": 25.00,
   "note": "Thanks for dinner"
 }
-Successful Response
 
-Status Code: 201
+* Successful Response
 
-Headers:
+* Status Code: 201
 
-Content-Type: application/json
+* Headers:
 
-Body:
+* Content-Type: application/json
 
-json
-Copy
-Edit
+* Body:
+
+
 {
   "payment": {
     "id": 2,
@@ -560,30 +557,28 @@ Edit
     "updated_at": "2024-07-03T12:00:00"
   }
 }
-Get All Payments for Current User
+* **Get All Payments for Current User
 Returns all payments where the current user is the payer. Used for the Payment History Page.
 
-Require Authentication: true
+* Require Authentication: true
 
-Request
+* Request
 
-Method: GET
+* Method: GET
 
-Route path: /api/payments/current
+* Route path: /api/payments/current
 
-Successful Response
+* Successful Response
 
 Status Code: 200
 
-Headers:
+* Headers:
 
-Content-Type: application/json
+* Content-Type: application/json
 
-Body:
+* Body:
 
-json
-Copy
-Edit
+
 {
   "payments": [
     {
@@ -597,30 +592,28 @@ Edit
     }
   ]
 }
-Get All Payments for an Expense
+* ** Get All Payments for an Expense
 Returns all payment records tied to a specific expense. Used to show who has paid on the Expense Details Page.
 
-Require Authentication: true
+* Require Authentication: true
 
-Request
+* Request
 
-Method: GET
+* Method: GET
 
-Route path: /api/payments/expense/:expenseId
+* Route path: /api/payments/expense/:expenseId
 
-Successful Response
+* Successful Response
 
-Status Code: 200
+* Status Code: 200
 
-Headers:
+* Headers:
 
-Content-Type: application/json
+* Content-Type: application/json
 
-Body:
+* Body:
 
-json
-Copy
-Edit
+
 {
   "payments": [
     {
@@ -634,42 +627,38 @@ Edit
     }
   ]
 }
-Update a Payment
+* **Update a Payment
 Marks an existing payment as paid or updates its metadata.
 
-Require Authentication: true
+* Require Authentication: true
 
-Request
+* Request
 
-Method: PUT
+* Method: PUT
 
-Route path: /api/payments/:paymentId
+* Route path: /api/payments/:paymentId
 
-Headers:
+* Headers:
 
-Content-Type: application/json
+* Content-Type: application/json
 
-Body:
+* Body:
 
-json
-Copy
-Edit
+
 {
   "status": "completed"
 }
-Successful Response
+* Successful Response
 
-Status Code: 200
+* Status Code: 200
 
-Headers:
+* Headers:
 
-Content-Type: application/json
+* Content-Type: application/json
 
-Body:
+* Body:
 
-json
-Copy
-Edit
+
 {
   "payment": {
     "id": 2,
