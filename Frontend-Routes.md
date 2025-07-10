@@ -27,7 +27,7 @@ This page displays different content based on the user's authentication status. 
 * `GET /`
 * `POST /api/expenses/:id/`
 
-## `/api/expenses`
+## `/expenses`
 
 ### All expenses
 
@@ -39,7 +39,7 @@ The page also includes a navigation bar with login/signup or logout buttons.
 
 * `POST /api/expenses/:id/`
 
-## `/api/expenses/:expenseId`
+## `/expenses/:expenseId`
 
 
 ### Expense detail page
@@ -54,7 +54,7 @@ This page displays detailed information about a specific expense, including all 
 * `DELETE /api/expenses/:expenseId/comments/:commentId`
 
 
-## `/api/expenses/:expenseId/payments`
+## `/expenses/:expenseId/payments`
 ### Payments list (within a specific expense)
 This endpoint is used on the /expenses/:expenseId detail page to show all payments related to that expense. Each listed user will have their payment status (Paid/Unpaid) displayed. If the user is logged in and part of the expense, they can mark their portion as paid.
 
