@@ -47,6 +47,10 @@ This page displays detailed information about a specific expense, including all 
 
 * `GET /expenses/:expenseId`
 
+* `PUT /expenses/:expenseId
+
+* `DELETE /expenses/:expenseId
+
 * `POST /expenses/:expenseId/comments`
 
 * `PUT /expenses/:expenseId/comments/:commentId`
