@@ -117,6 +117,8 @@ This page displays information about a specific user. If the visiting user is lo
 This page displays information about the current logged in user. This page will allow the user to update their account information including password.
 
 * `GET /profile` - This will display the Current User's Profile page
+* `GET /friends/pending` – Fetch the logged-in user's pending requests
+* `POST /friends/add` – Send a friend request to another user
 
 
 
