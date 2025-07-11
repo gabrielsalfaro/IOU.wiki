@@ -92,7 +92,9 @@ This endpoint is used on the /expenses/:expenseId detail page to show all paymen
 ### Friends list page
 This page displays a list of all friends of the currently logged-in user. It also displays incoming pending friend requests and allows the user to accept or decline them.
 
-* `GET /friends` – Fetch the logged-in user's friends and pending requests
+* `GET /friends` – Fetch the logged-in user's friends
+
+* `GET /friends/pending` – Fetch the logged-in user's pending requests
 
 * `POST /friends/add` – Send a friend request to another user
 
