@@ -108,8 +108,15 @@ This page displays a list of all friends of the currently logged-in user. It als
 ### User profile page
 This page displays information about a specific user. If the visiting user is logged in and not already friends with the viewed user, they can send a friend request.
 
+* `GET /users/:id` - This will display the Users/Friend's Profile page
 * `POST /friends/add` – Send a friend request to the user with id
 
+
+## `/profile`
+### User profile page
+This page displays information about the current logged in user. This page will allow the user to update their account information including password.
+
+* `GET /profile` - This will display the Current User's Profile page
 
 
 
