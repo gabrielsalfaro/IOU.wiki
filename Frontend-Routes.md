@@ -102,7 +102,6 @@ This page displays a list of all friends of the currently logged-in user. It als
 
 * `DELETE /friends/decline/:friendId` – Decline a pending friend request
 
-
 ## `/users/:id`
 ### User profile page
 This page displays information about a specific user. If the visiting user is logged in and not already friends with the viewed user, they can send a friend request.
