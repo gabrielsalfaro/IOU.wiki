@@ -49,7 +49,7 @@ This page displays detailed information about a specific expense, including all 
 
 * `PUT /expenses/:expenseId
 
-* `DELETE /expenses/:expenseId (redirect to dashboard)
+* `DELETE /expenses/:expenseId (redirect to all expenses)
 
 * `POST /expenses/:expenseId/comments`
 
