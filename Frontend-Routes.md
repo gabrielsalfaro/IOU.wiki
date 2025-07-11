@@ -25,7 +25,7 @@ This page displays a signup form.
 This page displays different content based on the user's authentication status. If the user is not logged in, they see the landing page along with a navigation bar that includes Log In and Sign Up buttons. If the user is logged in, they are shown the dashboard, which includes a navigation bar with a Log Out button. The dashboard provides an overview of the user’s balances, showing which friends they owe money to, which friends owe them, and the respective amounts. 
 
 * `GET /`
-* `POST /expenses/:id/`
+* `POST /expenses/:id/` (redirect to expense detail page)
 
 ## `/expenses`
 
