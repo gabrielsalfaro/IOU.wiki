@@ -820,5 +820,98 @@ Remove an existing friend from the active user's account.
     }
     ```
 
+## USERS
+
+---
+### Get All Users
+
+Returns a list of all registered users.
+
+* Require Authentication: true
+* Request
+  * Method: `GET`
+  * Route path: `/api/users`
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+    {
+      "users": [
+        {
+          "id": 1,
+          "username": "demo",
+          "email": "demo@aa.io",
+          "firstname": "Demo",
+          "lastname": "User",
+          "profileImage": "https://example.com/image1.jpg"
+        },
+        {
+          "id": 2,
+          "username": "jdoe",
+          "email": "jdoe@email.com",
+          "firstname": "John",
+          "lastname": "Doe",
+          "profileImage": "https://example.com/image2.jpg"
+        }
+      ]
+    }
+    ```
 
 
+---
+### Edit Current User
+
+Update the currently logged-in user's profile information.
+
+* Require Authentication: true
+* Request
+  * Method: `PUT`
+  * Route path: `/api/users/current`
+
+  * Body: 
+    ```json
+    {
+      "username": "newDemo",
+      "firstname": "New",
+      "lastname": "Name",
+      "email": "newdemo@aa.io",
+      "profileImage": "https://example.com/updatedimage.jpg"
+    }
+
+    ```
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+    {
+      "user": {
+        "id": 1,
+        "username": "newDemo",
+        "email": "newdemo@aa.io",
+        "firstname": "New",
+        "lastname": "Name",
+        "profileImage": "https://example.com/updatedimage.jpg"
+      }
+    }
+
+    ```
+
+* Successful Response
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+    {
+      "message": "Validation error",
+      "errors": {
+        "email": "Email must be valid",
+        "username": "Username is required"
+      }
+    }
+
+    ```
