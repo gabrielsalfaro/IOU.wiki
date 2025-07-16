@@ -820,6 +820,90 @@ Remove an existing friend from the active user's account.
     }
     ```
 
+---
+### Get all Pending Friend Requests
+
+Returns a list of all pending friend requests for the current user.
+
+* Require Authentication: true
+* Request
+  * Method: `GET`
+  * Route path: `/api/friends/pending`
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+    {
+      "friends": [
+        {
+          "id": 12,
+          "userId": 5,
+          "friendId": 3,
+          "status": "pending",
+          "createdAt": "2021-11-19 20:39:36",
+          "updatedAt": "2021-11-20 10:06:40"
+        }
+      ]
+    }
+
+    ```
+
+
+
+---
+### Accept a Pending Friend Request
+
+Updates the status of a pending friend request to "friend".
+
+* Require Authentication: true
+* Request
+  * Method: `PUT`
+  * Route path: `/api/friends/accept/:friendId`
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+    {
+      "message": "Friend request accepted.",
+      "friend": {
+        "id": 12,
+        "userId": 5,
+        "friendId": 3,
+        "status": "friend", // or accepted?
+        "createdAt": "2021-11-19 20:39:36",
+        "updatedAt": "2021-11-20 10:10:00"
+      }
+    }
+
+    ```
+
+---
+### Decline a Pending Friend Request
+
+Removes a pending friend request from the database.
+
+* Require Authentication: true
+* Request
+  * Method: `DELETE`
+  * Route path: `/api/friends/decline/:friendId`
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+    {
+      "message": "Friend request declined and removed."
+    }
+
+    ```
+
+
+
 ## USERS
 
 ---
