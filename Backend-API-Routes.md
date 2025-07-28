@@ -263,7 +263,7 @@ Returns all comments for the specified expense.
 * Require Authentication: true
 * Request
   * Method: `GET`
-  * Route path: `/api/expense/:expenseId/comments`
+  * Route path: `/api/expense/:expenseId`
   * Body: none
 
 * Successful Response
@@ -325,7 +325,7 @@ Creates a comment on the specified expense.
 * Require Authentication: true
 * Request
   * Method: `POST`
-  * Route path: `/api/expense/:expenseId/comments`
+  * Route path: `/api/expense/:expenseId`
   * Headers:
     * Content-Type: application/json
   * Body:
